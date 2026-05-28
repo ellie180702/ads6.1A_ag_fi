@@ -14,3 +14,10 @@ Combing the 2 datasets into 1
 Saving to JSON
     - https://www.geeksforgeeks.org/python/exporting-pandas-dataframe-to-json-file/
 
+T-Tests: 
+https://www.investopedia.com/terms/t/t-test.asp#toc-types-of-t-tests
+
+Random sampling: 
+https://www.geeksforgeeks.org/python/python-pandas-dataframe-sample/
+
+
