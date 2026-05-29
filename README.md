@@ -35,3 +35,6 @@ https://www.geeksforgeeks.org/machine-learning/ordinary-least-squares-ols/
 
 RMSE: 
 https://www.geeksforgeeks.org/machine-learning/calculating-rmse-using-scikit-learn/
+
+Linear Algebra:
+https://www.geeksforgeeks.org/numpy/numpy-linear-algebra/
