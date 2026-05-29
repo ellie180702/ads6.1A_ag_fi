@@ -32,3 +32,6 @@ https://www.w3schools.com/Python/python_ml_multiple_regression.asp
 
 OLS(Ordinary least squares) models:
 https://www.geeksforgeeks.org/machine-learning/ordinary-least-squares-ols/
+
+RMSE: 
+https://www.geeksforgeeks.org/machine-learning/calculating-rmse-using-scikit-learn/
