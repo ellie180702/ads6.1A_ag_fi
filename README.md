@@ -20,4 +20,6 @@ https://www.investopedia.com/terms/t/t-test.asp#toc-types-of-t-tests
 Random sampling: 
 https://www.geeksforgeeks.org/python/python-pandas-dataframe-sample/
 
-
+Data splitting: 
+https://www.geeksforgeeks.org/machine-learning/how-to-split-a-dataset-into-train-and-test-sets-using-python/
+https://www.geeksforgeeks.org/python/how-to-split-the-dataset-with-scikit-learns-train_test_split-function/
